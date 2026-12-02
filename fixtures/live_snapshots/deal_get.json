@@ -1,0 +1,11 @@
+{
+  "result": {
+    "ID": "101",
+    "TITLE": "Example deal",
+    "OPPORTUNITY": "900.00",
+    "CURRENCY_ID": "RUB",
+    "CATEGORY_ID": "0",
+    "STAGE_ID": "PREPARATION",
+    "ASSIGNED_BY_ID": "201"
+  }
+}

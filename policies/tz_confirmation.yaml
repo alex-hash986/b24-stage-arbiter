@@ -1,0 +1,22 @@
+category_id: 0
+control_stage_id: PREPAYMENT_INVOICE
+rollback_stage_id: PROPOSAL
+context_fields: [UF_CRM_TZ_VERSION, UF_CRM_SPECIFICATION]
+rules:
+  - rule_id: tz_required_fields
+    criterion: 'Заполнены версия ТЗ и ссылка или идентификатор спецификации.'
+    check:
+      kind: required_fields
+      fields: [UF_CRM_TZ_VERSION, UF_CRM_SPECIFICATION]
+    task_template: 'Заполнить обязательные поля сделки'
+    comment_template: 'Сделка возвращена из-за незаполненных обязательных полей.'
+  - rule_id: tz_confirmation
+    criterion: >-
+      ТЗ или спецификация явно подтверждены клиентом. Источники —
+      комментарии таймлайна и описания дел. Запрос на согласование не считается
+      подтверждением.
+    check:
+      kind: confirmation
+      pattern: '(?:^|\n)\s*клиент подтвердил(?:а)?\s+(?:тз|спецификацию)(?:\s|[.!,:]|$)'
+    task_template: 'Зафиксировать подтверждение ТЗ клиентом'
+    comment_template: 'Сделка возвращена до подтверждения ТЗ или спецификации.'

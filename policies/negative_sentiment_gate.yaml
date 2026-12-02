@@ -1,0 +1,14 @@
+category_id: 0
+control_stage_id: WON
+rollback_stage_id: EXECUTING
+rules:
+  - rule_id: negative_sentiment_gate
+    criterion: >-
+      В таймлайне и открытых делах отсутствуют необработанные жалобы и претензии,
+      а также открытые дела с истёкшим сроком DEADLINE.
+    check:
+      kind: quality
+      complaint_pattern: '\b(?:жалоб[ауые]|претензи[яюие]|недовольств[оа])\b'
+      resolved_pattern: '(?<!не )(?<!не\s\s)\b(?:закрыт[ао]?|урегулирован[ао]?|решен[ао]?|решён[ао]?)\b'
+    task_template: 'Обработать жалобу или просроченное дело'
+    comment_template: 'Сделка возвращена для устранения открытой проблемы.'

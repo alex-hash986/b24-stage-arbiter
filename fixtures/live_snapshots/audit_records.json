@@ -1,0 +1,56 @@
+[
+  {
+    "event_id": "example-1",
+    "deal_id": 102,
+    "category_id": 0,
+    "stage_id": "NEW",
+    "verdict": "ignored_non_target",
+    "context_sha256": null,
+    "effect_errors": null
+  },
+  {
+    "event_id": "example-2",
+    "deal_id": 102,
+    "category_id": 0,
+    "stage_id": "PREPARATION",
+    "verdict": "approve",
+    "context_sha256": "0000000000000000000000000000000000000000000000000000000000000001",
+    "effect_errors": null
+  },
+  {
+    "event_id": "example-3",
+    "deal_id": 101,
+    "category_id": 0,
+    "stage_id": "PREPARATION",
+    "verdict": "rollback",
+    "context_sha256": "0000000000000000000000000000000000000000000000000000000000000002",
+    "effect_errors": null
+  },
+  {
+    "event_id": "example-4",
+    "deal_id": 101,
+    "category_id": 0,
+    "stage_id": "NEW",
+    "verdict": "ignored_self_rollback",
+    "context_sha256": null,
+    "effect_errors": null
+  },
+  {
+    "event_id": "example-5",
+    "deal_id": 101,
+    "category_id": 0,
+    "stage_id": "PREPARATION",
+    "verdict": "rollback",
+    "context_sha256": "0000000000000000000000000000000000000000000000000000000000000002",
+    "effect_errors": null
+  },
+  {
+    "event_id": "example-6",
+    "deal_id": 101,
+    "category_id": 0,
+    "stage_id": "NEW",
+    "verdict": "ignored_self_rollback",
+    "context_sha256": null,
+    "effect_errors": null
+  }
+]

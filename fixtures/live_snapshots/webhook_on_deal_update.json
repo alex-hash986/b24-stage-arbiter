@@ -1,0 +1,11 @@
+{
+  "event": "ONCRMDEALUPDATE",
+  "data[FIELDS][ID]": "101",
+  "ts": "1767225600",
+  "event_handler_id": "1",
+  "auth[application_token]": "synthetic-token",
+  "auth[domain]": "portal.example.invalid",
+  "auth[client_endpoint]": "https://portal.example.invalid/rest/",
+  "auth[server_endpoint]": "https://oauth.example.invalid/rest/",
+  "auth[member_id]": "synthetic-member"
+}

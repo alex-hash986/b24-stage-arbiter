@@ -1,0 +1,26 @@
+{
+  "result": [
+    {
+      "ID": "1",
+      "TYPE_ID": "6",
+      "PROVIDER_ID": "CRM_TASKS_TASK",
+      "PROVIDER_TYPE_ID": "TASKS_TASK",
+      "SUBJECT": "Example activity",
+      "DESCRIPTION": "Example description",
+      "COMPLETED": "N",
+      "STATUS": "1",
+      "RESPONSIBLE_ID": "201"
+    },
+    {
+      "ID": "2",
+      "TYPE_ID": "6",
+      "PROVIDER_ID": "CRM_TASKS_TASK",
+      "PROVIDER_TYPE_ID": "TASKS_TASK",
+      "SUBJECT": "Example activity",
+      "DESCRIPTION": "Example description",
+      "COMPLETED": "N",
+      "STATUS": "1",
+      "RESPONSIBLE_ID": "201"
+    }
+  ]
+}

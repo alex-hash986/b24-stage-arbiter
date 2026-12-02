@@ -1,0 +1,9 @@
+category_id: 0
+control_stage_id: PREPARATION
+rollback_stage_id: NEW
+rules:
+  - rule_id: minimum_amount
+    criterion: "Сумма сделки должна быть не ниже порога в валюте сделки"
+    min_amount: "1000.00"
+    task_template: "Уточнить сумму сделки"
+    comment_template: "Сделка возвращена на предыдущую стадию из-за суммы ниже порога."
