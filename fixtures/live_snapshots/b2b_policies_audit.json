@@ -1,0 +1,67 @@
+{
+  "delivery": "ONCRMDEALUPDATE",
+  "judge": "mock",
+  "cases": {
+    "discount_cap": {
+      "category_id": 0,
+      "transitions": [
+        {
+          "stage_id": "PREPARATION",
+          "verdict": "rollback",
+          "rule_id": "discount_cap",
+          "evidence_quote": "Обещал клиенту скидку 20%",
+          "effect_errors": null,
+          "comment_verified": true,
+          "assigned_task_verified": true
+        },
+        {
+          "stage_id": "NEW",
+          "verdict": "ignored_self_rollback"
+        }
+      ],
+      "final_stage_id": "NEW"
+    },
+    "tz_confirmation": {
+      "category_id": 0,
+      "transitions": [
+        {
+          "stage_id": "PREPARATION",
+          "verdict": "rollback",
+          "rule_id": "tz_confirmation",
+          "evidence_quote": "Комментарии и описания дел отсутствуют",
+          "effect_errors": null,
+          "comment_verified": true,
+          "assigned_task_verified": true
+        },
+        {
+          "stage_id": "NEW",
+          "verdict": "ignored_self_rollback"
+        },
+        {
+          "stage_id": "PREPARATION",
+          "verdict": "approve"
+        }
+      ],
+      "final_stage_id": "PREPARATION"
+    },
+    "negative_sentiment_gate": {
+      "category_id": 0,
+      "transitions": [
+        {
+          "stage_id": "PREPARATION",
+          "verdict": "rollback",
+          "rule_id": "negative_sentiment_gate",
+          "evidence_quote": "Жалоба клиента: сроки сорваны, нас это не устраивает, ждём возврат.",
+          "effect_errors": null,
+          "comment_verified": true,
+          "assigned_task_verified": true
+        },
+        {
+          "stage_id": "NEW",
+          "verdict": "ignored_self_rollback"
+        }
+      ],
+      "final_stage_id": "NEW"
+    }
+  }
+}
